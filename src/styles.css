@@ -1,0 +1,10 @@
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+h1 {
+  animation: rise 1s ease-out both;
+}
